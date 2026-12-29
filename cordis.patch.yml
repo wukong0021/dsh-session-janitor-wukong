@@ -1,0 +1,3 @@
+- insert:
+    - id: session-janitor
+      name: dsh-session-janitor

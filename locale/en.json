@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Permanent session deletion",
+    "description": "Adds \"Delete session permanently\" to a session's context menu and header overflow menu. After confirmation it calls DSH's built-in deletion API to permanently remove the session's stored history, workspace references, and attached subagent and side-conversation sessions. This cannot be undone, and running work in those sessions is stopped. Available in the Web and Desktop clients only."
+  }
+}
