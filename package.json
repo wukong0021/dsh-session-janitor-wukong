@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Permanently delete a DSH session from its context menu.",
+  "license": "MIT",
   "icon": "./icon.svg",
   "type": "module",
   "exports": {

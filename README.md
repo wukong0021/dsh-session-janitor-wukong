@@ -19,3 +19,7 @@
 - 依赖当前版本 DSH 的 Agent 生命周期实现（`agentLoop.lifecycle(<会话ID>)` Cordis effect）；若未来版本改名，插件会回退为提示“会话正被占用”，不会破坏数据。
 - 仅 Web / 桌面客户端可用；CLI、ACP、SDK 等没有此界面。
 - 本插件不向模型注册任何工具，删除只能由用户在界面上发起。
+
+## 许可证
+
+本项目采用 MIT 许可证，详见 [LICENSE](LICENSE)。
